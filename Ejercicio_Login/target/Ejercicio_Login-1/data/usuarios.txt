@@ -1,0 +1,2 @@
+1,Administrador,admin@admin.com,admin123,admin
+1234,Wilson,w@correo.com,1234,usuario

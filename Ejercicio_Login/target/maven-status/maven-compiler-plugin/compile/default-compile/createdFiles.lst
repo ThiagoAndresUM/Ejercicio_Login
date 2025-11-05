@@ -1,0 +1,5 @@
+Modelo\GestionarUsuarios.class
+Servlets\ServletUsuarios.class
+com\mycompany\ejercicio_login\resources\JavaEE8Resource.class
+com\mycompany\ejercicio_login\JAXRSConfiguration.class
+Modelo\Usuario.class
